@@ -1,3 +1,8 @@
+## LineCraft v1.2.11
+
+### Cải thiện thanh công cụ đáy
+- **Thanh công cụ đáy luôn giữ 1 hàng trên mọi tỉ lệ màn hình:** Tự động co giãn kích thước nút và khoảng cách mượt mà khi chiều ngang cửa sổ thu hẹp (như màn hình vuông / 4:3) cho đến ngưỡng vừa tay (`29px`), sau đó giữ nguyên kích thước nút và gom phần còn lại vào nút **⋯** thay vì xuống hàng hay thu nhỏ quá mức.
+
 ## LineCraft v1.2.10
 
 ### Sửa lỗi chạy trên máy tính mới
