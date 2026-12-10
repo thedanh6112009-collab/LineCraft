@@ -1,3 +1,8 @@
+## LineCraft v1.2.10
+
+### Sửa lỗi chạy trên máy tính mới
+- **Sửa lỗi thiếu `WebView2Loader.dll` khi mở ở máy khác:** Đóng gói sẵn `WebView2Loader.dll` vào cả bộ cài đặt **`LineCraft_v1.2.10_Setup.exe`** lẫn bản chạy độc lập **`LineCraft.exe`**, đồng thời bộ cài tự động kiểm tra và cài đặt **Microsoft Edge WebView2 Runtime** nếu máy đích chưa có sẵn.
+
 ## LineCraft v1.2.9
 
 ### Sửa lỗi & Tinh gọn giao diện PDF
